@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <header>
+    <h1>CodeCampus</h1>
+    <p>computer science learning Hub</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about-us">About Us</a>
+    <a href="#courses">Courses</a>
+    <a href="#resources">Resources</a>
+    <a href="#registration">Register</a>
+  </nav>
+  <main>
+    <section id="home">
+        <h2>WELCOME TO CODECAMPUS</h2>
+        <P>CodeCampus is a learning platform created by conputer science students to help others learn about computing and technology.</P>
+        <p>Explore our courses and learning resources to develop your computing skills</p>
+</section>
+<hr>
+<section id="about us">
+    <h2>ABOUT US</h2>
+    <P>We are a group of ten 100 level students in computer science at babcock university working on a cos 107 project.</P>
+    <div class="table-area">
+        <table border="1">
+            <caption>OUR GROUP MEMBERS</caption>
+            <tr>
+                <th>S/N</th>
+                <th>Name</th>
+                <th>Matric number</th>
+                <th>department</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Okoye Ebubechukwu</td>
+                <td>26/0634</td>
+                    <td>computer science</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Okeke Goodluck</td>
+                <td>26/1438</td>
+                <td>computer science</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Okeziem-Nwoko Chikaima Ujunwa</td>
+                <td>26/1251</td>
+                <td>computer science</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Okon Enobong Gift</td>
+                <td>26/0603</td>
+                <td>computer science</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Okoroigwe Chisom</td>
+                <td>25/0711</td>
+                <td>computer science</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Okon Nsikan-Abasi Aneikan</td>
+                <td>26/2299</td>
+                <td>computer science</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Okoro David Patrick</td>
+                <td>26/1975</td>
+                <td>computer science</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td>Okpanachi Victor Enyojo</td>
+                <td>26/0252</td>
+                <td>computer science</td>
+            </tr>
+            <tr>
+                <td>9</td>
+                <td>Okwy-Amahlu Michael Chukwudalu</td>
+                <td>26/0602</td>
+                <td>computer science</td>
+            </tr>
+            <tr>
+                <td>10</td>
+                <td>Oladapo Abdulsalam Omobolahan</td>
+                <td>26/0016</td>
+                <td>computer science</td>
+
+            </tr>
+        </table>
+    </div>
+    <p><img src="ors.jpg" width="250" height="250" alt="kamsi style="max-width:100%;object-fit:contain;"></p>
+</section>
+    <section id="courses">
+        <h2>OUR COURSES</h2>
+        <article>
+            <h3>web design</h3>
+            <P>web design is the process of craeting anddesigning websites. It involves arranging text, images, colours and graphics to make websites attractive and user-friendly</P>
+
+        </article>
+        <article>
+            <h3>Artificial Intelligence</h3>
+            <p>Artificial intelligence is a branch of cimputer science that enables machines to perform tasks that normally require human intelligence, such as learning and problem solving</p>
+
+        </article>
+        <article>
+            <h3>Data Analysis</h3>
+            <p>Data anlysis is the process of collecting, cleaning and examining data to duscover useful information and patterns. Common tools include excel, sql and python</p>
+        </article>
+        <article>
+            <h3>Software Develpoment</h3>
+            <p>Software development involves creating and maintaining computer programs. Examples of software include operatind systens, web browsers and mobile applications</p>
+        </article>
+    </section>
+    <hr>
+    <section id="resources">
+        <h2>LEARNING RESOURCES</h2>
+        <H3>INTRODUCTION TO COMPUTING-AUDIO</H3>
+        <audio src="aud.mp3" controls></audio>
+        <h3>HTML tutorial-video</h3>
+        <video width="400"controls>
+            <source src="itachi.MP4" controls loop muted></video>
+    </section>
+    <hr>
+    <section id="registration">
+        <h2>COURSE REGISTRATION</h2>
+        <P>Select a course you would like to learn</P>
+        <!--Demonstration form only. no server or database is connected-->
+        <form action="#registration" method="post">
+            <label for="name">NAME:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+            <label for="matric">Matric number:</label>
+            <input type="text" id="matric" name="matric_number" placeholder="Enter your matric number" required><br><br>
+            <label for="email">EMAIL:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+            <p>Gender:</p>
+            <label><input type="radio" name="gender" value="male">Male</label>
+            <label><input type="radio" name="gender" value="female">Female</label><br><br>
+            <label for="course"> select course:</label>
+            <select id="course" name="course" required>
+                <option value="">choose a course</option>
+                <option value="web">web design</option>
+                <option value="AI">Artificial intelligence</option>
+                <option value="data">Data analysis</option>
+                <option value="software">Software Development</option>
+            </select>
+            <p>preferred learning resiurces:</p>
+            <label><input type="checkbox" name="resources" value="audio">audio lessons</label><br>
+            <label><input type="checkbox" name="resources" value="video">video tutorials</label><br>
+            <input type="submit" value="Register">
+            <input type="reset" value="clear">
+
+            
+
+        
+        </form>
+        
+    </section>
+
+    
+
+        
+
+    
+  </main>
+  
+    
+  
+</body>
+</html>
